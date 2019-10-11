@@ -48,8 +48,8 @@ Following the diagram it is possible understand the situation:
   Producer can decide to store them inside the "Producer's facility" or can decide to leave them in "Customer's facility" 
   (could be a different location, like a different PC for example...).
   After that, when Customer will come back, we can have two situation:
-  ** Customer can handle direct the product because it is in Customer's facility. 
-  ** Customer have to call the Producer and ask to deliver again the product.
+  * * Customer can handle direct the product because it is in Customer's facility. 
+  * * Customer have to call the Producer and ask to deliver again the product.
      In this second case, there will need a bidirectional connection between Producer and Customer.
 
 
