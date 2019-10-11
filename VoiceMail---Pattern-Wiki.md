@@ -1,5 +1,5 @@
 # VoiceMail-Pattern
-## A new pattern idea: VoiceMail Pattern
+## A (not so new ?) pattern idea: VoiceMail Pattern
 
 The problem was simple: it was not possible use the Producer-Consumer Pattern because Consumer could not be always "online". In those cases we have to save the "products" somewhere. But how does the Consumer can know about these products? With a **VoiceMail**!
 
@@ -52,6 +52,9 @@ Following the diagram it is possible understand the situation:
   * Customer have to call the Producer and ask to deliver again the product.
      In this second case, there will need a bidirectional connection between Producer and Customer.
 
-
+## Code Example
+In Code Example, there are two python scripts, Customer.py and Producer.py.
+VoiceMail is a sqlite3 database.
+"Phone call" has made by a socket connection.
 
  
