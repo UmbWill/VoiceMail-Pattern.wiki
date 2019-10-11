@@ -7,7 +7,7 @@ In this pattern there are lots of **Producers** and one **Customer**(changed fro
 
 ### Normal case: Customer is at home
 
-![NormalCase Diagram](https://user-images.githubusercontent.com/56282691/66615079-531ed800-ec06-11e9-9d08-6f78ed166a6b.png)
+![NormalCase Diagram](https://user-images.githubusercontent.com/56282691/66616478-df7fc980-ec0b-11e9-8014-07bbe5279249.png)
 
 Following the diagram it is possible understand the situation:
 1. Producer complete his task and try to call the customer to deliver the final product.
@@ -21,7 +21,7 @@ In example-code Producer try to call Customer via socket, if the connection will
 
 For some reason could be that the Customer process will not be ready/online or simple not started yet.
 In this case we don't want lose the product, and we want store it somewhere and leave inside the Customer's VoiceMail a message ("ProductName", "Message").
-![AfterAbnormalCase Diagram](https://user-images.githubusercontent.com/56282691/66615014-0c30e280-ec06-11e9-8111-e9b97509dded.png)
+![AfterAbnormalCase Diagram](https://user-images.githubusercontent.com/56282691/66616533-266dbf00-ec0c-11e9-9976-867179e5a0d4.png)
 
 Following the diagram it is possible understand the situation:
 1. Producer complete his task and try to call the customer to deliver the final product.
@@ -33,7 +33,7 @@ Following the diagram it is possible understand the situation:
 
 Customer come back and see the messages inside the VoiceMail. After read it, he can take the proper action.
 
-![AbnormalCase Diagram](https://user-images.githubusercontent.com/56282691/66615135-79447800-ec06-11e9-8ab0-ffa05d747d9b.png)  
+![AbnormalCase Diagram](https://user-images.githubusercontent.com/56282691/66616626-8fedcd80-ec0c-11e9-8abb-0c8e0b5e0bb0.png)  
 
 Following the diagram it is possible understand the situation:
 1. Customer come back and see that there are messages inside the VoiceMail.
